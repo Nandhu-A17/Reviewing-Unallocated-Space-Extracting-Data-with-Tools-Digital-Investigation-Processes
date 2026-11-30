@@ -42,7 +42,10 @@ flowchart TD
 
 
 ## OUTPUT:
-Unallocated Space Analysis and Extracted Data Report
+
+<img width="730" height="425" alt="Screenshot 2026-05-26 070623" src="https://github.com/user-attachments/assets/ad32da44-dacc-4fba-bfe2-2518afc89c61" />
+
+<img width="1920" height="1200" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/5169a992-bf12-469b-ae1f-78eeffa28c10" />
 
 ## RESULT:
 The unallocated space was successfully analyzed, data was extracted, and the digital investigation process was followed effectively.
